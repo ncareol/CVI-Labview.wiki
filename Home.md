@@ -1,0 +1,1 @@
+Labview code for the CVI instrument display and control has been deprecated in favor a new python code base.  This flew on projects from PACDEX, PREDICT to ICE-T.  See CVI-Python repository for replacement code.
